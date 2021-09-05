@@ -1,18 +1,27 @@
 Login as root
+
 Apt update
+
 Apt upgrade
+
 adduer hicdex
+
 usermod -aG sudo hicdex
+
 Exit
-# END ROOT SESSION
+
+
 # BEGIN USER SESSION
+
 ssh hicdex@66.94.122.192
+
 sudo apt install git
 
 
 # INSTALL DOCKER https://docs.docker.com/engine/install/ubuntu/
 
 sudo apt-get update
+
 sudo apt-get install \apt-transport-https \ca-certificates \curl \gnupg \lsb-release
 
 curl -fsSLhttps://download.docker.com/linux/ubuntu/gpg | sudo gpg --dearmor -o /usr/share/keyrings/docker-archive-keyring.gpg
@@ -21,20 +30,25 @@ Echo \ "deb [arch=amd64 signed-by=/usr/share/keyrings/docker-archive-keyring.gpg
   $(lsb_release -cs) stable"| sudo tee /etc/apt/sources.list.d/docker.list >/dev/null
 
  sudo apt-get update
+
  sudo apt-get install docker-ce docker-ce-cli containerd.io
 
 #test docker
+
 sudo docker run hello-world
 
 #install docker-compose https://docs.docker.com/compose/install/
+
  sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
 
  sudo chmod +x /usr/local/bin/docker-compose
 
 #download hicdex source
+
 git clone https://github.com/IntegroLabs/hicdex.git
 
 #download hicdex metadata
+
 git clone https://github.com/IntegroLabs/hicdex-metadata.git
 
 #prepare compose
@@ -63,6 +77,7 @@ FIND AND UNCOMMENT under hasura
 
 TODO ENV VAR SETUP
 Currently editing docker-compose for uses of following values as this did not appear to work
+
 https://docs.docker.com/compose/environment-variables/
 
 POSTGRES_PASSWORD
