@@ -10,7 +10,7 @@ Exit
 
 # BEGIN USER SESSION
 
-    ssh hicdex@66.94.122.192
+    ssh hicdex@x.x.x.x
     sudo apt install git
 
 
