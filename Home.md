@@ -1,12 +1,9 @@
 Login as root
 
-Apt update
-
-Apt upgrade
-
-adduer hicdex
-
-usermod -aG sudo hicdex
+    apt update
+    apt upgrade
+    adduer hicdex
+    usermod -aG sudo hicdex
 
 Exit
 
