@@ -91,16 +91,16 @@ There is no bootstrap/backup restore process aside from machine image backup/res
 
 Caddy Config for basic reverse proxy 
 
-version: "3.8"
+    version: "3.8"
 
-services:
-  caddy:
-    image: caddy:2.4.0-alpine
-    restart: always
-    ports:
-      - "80:80"
-      - "443:443"
-    volumes:
-      - ./Caddyfile:/etc/caddy/Caddyfile
-      - /opt/caddy_data:/data
-      - /opt/caddy_config:/config
+    services:
+      caddy:
+        image: caddy:2.4.0-alpine
+        restart: always
+        ports:
+          - "80:80"
+          - "443:443"
+        volumes:
+          - ./Caddyfile:/etc/caddy/Caddyfile
+          - /opt/caddy_data:/data
+          - /opt/caddy_config:/config
