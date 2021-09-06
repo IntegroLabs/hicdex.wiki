@@ -41,7 +41,7 @@ Exit
 
 #download hicdex metadata
 
-   git clone https://github.com/IntegroLabs/hicdex-metadata.git
+    git clone https://github.com/IntegroLabs/hicdex-metadata.git
 
 #prepare compose
     cd hicdex
